@@ -3,3 +3,7 @@ config.json
 .env
 package-lock.json
 *.log
+node_modules/
+config.json
+.env
+package-lock.json
